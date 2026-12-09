@@ -24,10 +24,33 @@
 }
 
 body {
-    background-color: var(--bg-dark);
+    background-color: #08090d;
+    background-image: 
+        radial-gradient(circle at 12% 18%, rgba(138, 160, 184, 0.26) 0%, transparent 52%),
+        radial-gradient(ellipse at 78% 28%, rgba(217, 78, 40, 0.34) 0%, rgba(232, 148, 40, 0.16) 38%, transparent 72%),
+        radial-gradient(circle at 50% 88%, rgba(146, 196, 158, 0.22) 0%, rgba(138, 160, 184, 0.12) 45%, transparent 80%),
+        linear-gradient(180deg, #050609 0%, #0b0d13 40%, #07080b 80%, #0d0f14 100%);
+    background-attachment: fixed;
     color: var(--text-cream);
     font-family: var(--font-body);
     line-height: 1.7;
+    min-height: 100vh;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image: url('paper_292.jpg');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.45;
+    mix-blend-mode: screen;
+    pointer-events: none;
+    z-index: 9999;
 }
 
 .site-header {
@@ -301,6 +324,8 @@ h2 {
     color: var(--text-cream);
     border-color: var(--rc-orange);
 }
+
+
 
 footer {
     background-color: var(--bg-panel);

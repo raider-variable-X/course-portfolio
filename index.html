@@ -1,124 +1,193 @@
 <!DOCTYPE html>
-
-<!--
-
-INSTRUCTIONS: HOW TO CHANGE THIS PAGE:
-
-1. Change "Student Name" in the title above to your real name.
-
-2. Change "Your Name" in the big heading below to your real name.
-
-3. Change "your-username" to your real GitHub username in both links.
-
-4. Change "your-repo-name" to the name of this repository.
-
-5. Change "Course Name" to the name of your class.
-
-6. Change "Semester Year" to match when you are taking this class.
-
-7. Add links to your work:
-    - Find the words that say "Exercise 01", "Assignment 01", etc.
-    - Between the quote marks in href="", put the relative link to your work in the subfolder. You can simply link to the subfolder name. Take a look at the example folders and links to see how to do this.
-    - For work not yet started/completed, you can leave the href="" blank until you are ready.
-    - Change the words "Exercise 01" to match the name of the exercise. Do the same for assignments and projects. If you add your discussion posts, do the same for them.
-    - Do this for each piece of work you finish.
-
-8. You can add more links by copying a whole line like this:
-    <li><a href="">New Work Name</a></li>
-    Then paste it below the last one in that section.
-
-9. Save your changes and push to GitHub when you are done. Remember you can use GitHub Desktop to help you with this.
-
-Remember: During the course, if you want, you can style your homepage to introduce your own style and aesthetics. To start, keep this page simple and plain. This is just a template to get you started. Embrace the handcrafted approach to web design and development: change things to make them your own.
-
-Remember: You must have a GitHub account, a new GitHub repository for this course, and this file (index.html) in that repository. 
-
-Remember: You must create subfolders for each piece of coursework as the semester progresses.
-
--->
-
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <title>Course Portfolio</title>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Xavier Smith - CMPA 3304</title>
-    </head>
 
-    <body>
-        <header>
-            <h1>Xavier Smith</h1>
-            <h2>Course Homepage</h2>
-            <p>CMPA 3304 - Fall 2026</p>
-            <p>This is my homepage for the course.</p>
-            <p>The following links will take you to my coursework.</p>
-            <nav>
-                <a href="https://github.com/raider-variable-X">My GitHub Profile</a>
-                |
-                <a href="https://github.com/raider-variable-X/course-portfolio">
-                    My Course Repository
-                </a>
-            </nav>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xavier Smith - CMPA 3304</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=IBM+Plex+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="ad-sheet">
+        <!-- Magazine Ad Top Header -->
+        <header class="ad-header">
+            <h1 class="masthead">XAVIER SMITH . . .</h1>
+            <div class="sub-strip">
+                <span>CMPA 3304 — FALL 2026</span>
+                <nav aria-label="External Repositories">
+                    <a href="https://github.com/raider-variable-X" target="_blank" rel="noopener noreferrer">GITHUB PROFILE &nearr;</a>
+                    <span class="sep">/</span>
+                    <a href="https://github.com/raider-variable-X/course-portfolio" target="_blank" rel="noopener noreferrer">COURSE REPOSITORY &nearr;</a>
+                </nav>
+            </div>
         </header>
 
-        <main>
-            <section>
-                <h2>Exercises</h2>
-                <ul>
-                    <li><a href="exercise-01/">First Steps</a></li>
-                    <li><a href="exercise-02/">Field Trip to the Web Design Museum</a></li>
-                    <li><a href="exercise-03/">Create and Deploy Your Course Portfolio</a></li>
-                    <li><a href="exercise-04/">The Box Model</a></li>
-                    <li><a href="exercise-05/">Flexbox Froggy</a></li>
-                    <li><a href="week-04-exercise-01/">Dev Tools Vandalism</a></li>
-                    <li><a href="week-04-exercise-02/">Responsive Layout Techniques</a></li>
-                    <li><a href="week-05-exercise-01/">Interactive Buttons</a></li>
-                    <li><a href="week-06-exercise-01/">Navigation Lab</a></li>
-                </ul>
-            </section>
+        
+        <section class="hero-plate" aria-label="Course Overview">
+            <div class="hero-plate-grid">
+                <div class="hero-copy">
+                    <span class="te-tag">UNIT 00 // ARCHIVE INDEX</span>
+                    <h2>COURSE HOMEPAGE</h2>
+                    <p>
+                        This is my homepage for the course. Each module below documents handcrafted HTML5 structure, CSS layout architecture, and interactive web builds completed across the semester.
+                    </p>
+                </div>
+                <div class="hero-specs">
+                    <div class="spec-row">
+                        <span class="spec-label">HANDLE</span>
+                        <span class="spec-val">RAIDER-VARIABLE-X</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">STATUS</span>
+                        <span class="spec-val">08 ACTIVE MODULES</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">OUTPUT</span>
+                        <span class="spec-val">GITHUB PAGES // LIVE</span>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-            <section>
-                <h2>Assignments</h2>
-                <ul>
-                    <li><a href="assignment-01/">Assignment 01:Semantic HTML</a></li>
-                    <li><a href="assignment-02/">Assignment 02:My Own Web Inspiration</a></li>
-                </ul>    
-            </section>
-
-            <section>
-                <h2>Projects</h2>
-                <ul>
-                    <li><a href="project-01/">Personal Landing Page</a></li>
-                    <li><a href="project-02/">Final Project - My Professional Portfolio</a></li>
-                </ul>
-            </section>
-
-            <!-- <section>
-                <h2>Discussions</h2>
-                <p>
-                    I can optionally create a subfolder for each course
-                    discussion post I make. If I want to, I can copy my
-                    discussion post's content, create a new
-                    <code>index.html</code>
-                    file in the subfolder, and then paste the content. After
-                    pasting, I can create an HTML and CSS page out of my
-                    discussion post.
-                </p>
-                <p>I remember that this is entirely optional, unlike for the other coursework! However, it is a good way to practice your HTML and CSS skills, and it is a good way to share your thoughts and ideas.</p>
-                <ul>
+        <main class="ad-columns">
+           
+            <section class="course-block" aria-labelledby="projects-heading">
+                <div class="block-title-row">
+                    <h2 id="projects-heading">01 // PROJECTS</h2>
+                    <span class="module-code">MOD-01</span>
+                </div>
+                <ul class="link-list">
                     <li>
-                        <a href="example-discussion-00/">Example Discussion 00</a>
+                        <a href="project-01/">
+                            <span class="item-name">Personal Landing Page</span>
+                            <span class="item-arrow">[OPEN &rarr;]</span>
+                        </a>
                     </li>
-                    <li><a href="discussion-01/">Discussion 01</a></li>
-                    <li><a href="discussion-02/">Discussion 02</a></li>
-                    <li><a href="discussion-03/">Discussion 03</a></li>
+                    <li>
+                        <a href="project-02/">
+                            <span class="item-name">Final Project - My Professional Portfolio</span>
+                            <span class="item-arrow">[OPEN &rarr;]</span>
+                        </a>
+                    </li>
                 </ul>
-            </section> -->
+            </section>
+
+         
+            <aside class="te-synth-breaker" aria-label="Minimoog Model D Hardware Divider">
+                <div class="te-panel-bar">
+                    <span class="te-led"></span>
+                    <span class="te-model">UNIT-A // MINIMOOG MODEL D (1970)</span>
+                    <span class="te-mode">ANALOG MONO</span>
+                </div>
+                <div class="te-screen-bay">
+                    <img src="./synth-05-minimoog-model-d.png" alt="Minimoog Model D Analog Synthesizer">
+                </div>
+                <div class="te-panel-footer">
+                    <span>OSC BANK: 3 VCO</span>
+                    <span>FILTER: 24DB LADDER</span>
+                    <span>CH: 01</span>
+                </div>
+            </aside>
+
+           
+            <section class="course-block" aria-labelledby="assignments-heading">
+                <div class="block-title-row">
+                    <h2 id="assignments-heading">02 // ASSIGNMENTS</h2>
+                    <span class="module-code">MOD-02</span>
+                </div>
+                <ul class="link-list">
+                    <li>
+                        <a href="assignment-01/">
+                            <span class="item-name">Assignment 01: Semantic HTML</span>
+                            <span class="item-arrow">[OPEN &rarr;]</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+           
+            <aside class="te-synth-breaker" aria-label="Yamaha DX7 Hardware Divider">
+                <div class="te-panel-bar">
+                    <span class="te-led"></span>
+                    <span class="te-model">UNIT-B // YAMAHA DX7 (1983)</span>
+                    <span class="te-mode">FM DIGITAL</span>
+                </div>
+                <div class="te-screen-bay">
+                    <img src="./synth-01-yamaha-dx7.png" alt="Yamaha DX7 Digital Synthesizer">
+                </div>
+                <div class="te-panel-footer">
+                    <span>OPERATORS: 6 FM</span>
+                    <span>ALGORITHMS: 32</span>
+                    <span>CH: 02</span>
+                </div>
+            </aside>
+
+           
+            <section class="course-block" aria-labelledby="exercises-heading">
+                <div class="block-title-row">
+                    <h2 id="exercises-heading">03 // EXERCISES</h2>
+                    <span class="module-code">MOD-03</span>
+                </div>
+                <ul class="link-list">
+                    <li>
+                        <a href="exercise-04/">
+                            <span class="item-name">The Box Model</span>
+                            <span class="item-arrow">[OPEN &rarr;]</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="week-04-exercise-01/">
+                            <span class="item-name">Dev Tools Vandalism</span>
+                            <span class="item-arrow">[OPEN &rarr;]</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="week-04-exercise-02/">
+                            <span class="item-name">Responsive Layout Techniques</span>
+                            <span class="item-arrow">[OPEN &rarr;]</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="week-05-exercise-01/">
+                            <span class="item-name">Interactive Buttons</span>
+                            <span class="item-arrow">[OPEN &rarr;]</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="week-06-exercise-01/">
+                            <span class="item-name">Navigation Lab</span>
+                            <span class="item-arrow">[OPEN &rarr;]</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+   
+            <aside class="te-synth-breaker" aria-label="Akai MPC60 Hardware Divider">
+                <div class="te-panel-bar">
+                    <span class="te-led"></span>
+                    <span class="te-model">UNIT-C // AKAI MPC60 (1988)</span>
+                    <span class="te-mode">12-BIT SAMPLER</span>
+                </div>
+                <div class="te-screen-bay">
+                    <img src="./synth-03-akai-mpc60.png" alt="Akai MPC60 Integrated Rhythm Machine">
+                </div>
+                <div class="te-panel-footer">
+                    <span>SAMPLE RATE: 40KHZ</span>
+                    <span>PADS: 16 VELOCITY</span>
+                    <span>CH: 03</span>
+                </div>
+            </aside>
         </main>
 
-        <footer>
-            <p>&copy; 2026 raider-variable-X </p>
+        <footer class="ad-footer">
+            <p>&copy; 2026 RAIDER-VARIABLE-X &bull; CMPA 3304 COURSE PORTFOLIO</p>
         </footer>
-    </body>
+    </div>
+</body>
+
 </html>
